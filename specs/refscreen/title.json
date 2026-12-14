@@ -1,0 +1,73 @@
+{
+ "name": "title",
+ "ref": "title_ref.png",
+ "size": [
+  720,
+  1280
+ ],
+ "res_dir": "res://assets/ui/title_ref",
+ "font_dir": "res://assets/fonts/title_ref",
+ "slots": [],
+ "_bars_suggested": [
+  {
+   "id": "bar0",
+   "near": [
+    [
+     570,
+     974,
+     648,
+     995
+    ]
+   ]
+  }
+ ],
+ "taps": [
+  {
+   "id": "play",
+   "rects": [
+    [
+     211,
+     1053,
+     511,
+     1117
+    ]
+   ],
+   "_label": "PLAY"
+  }
+ ],
+ "_static_text": [
+  "MERGE",
+  "FATE",
+  "PLAY",
+  "MERGE"
+ ],
+ "_todo": [
+  "check title_draft.png; delete slots that never change",
+  "add bars / sprites / taps / select_frames by hand (see hamlet.json, barracks.json)",
+  "same live value in several places -> merge into one slot id"
+ ],
+ "erase": [
+  {
+   "rect": [
+    194,
+    1139,
+    527,
+    1218
+   ]
+  },
+  {
+   "rect": [
+    298,
+    1219,
+    422,
+    1256
+   ]
+  },
+  {
+   "gemini_star": [
+    608,
+    1173
+   ]
+  }
+ ]
+}

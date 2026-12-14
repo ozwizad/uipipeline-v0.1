@@ -1,0 +1,309 @@
+& Gray Wolf strike for
++1 extra item choice after Boss & Elite fights.
++1 starting ration per level.
++10 max HP and more grid slots per level.
++10 max sanity per level.
++10 SANITY
++15% Critical Strike chance.
++15% DMG
++15% DMG This Run
++15% Lifesteal on Magic items.
++25% Forged Surge damage on merge.
++3 heal on bite per rank.
++3 SANGUINE HP
++30% Gold from all encounters.
++35% damage vs enemies below 40% HP.
++4 GLACIAL BLK
++4 wolf bite damage per rank.
++6 starting Block every combat.
++6 starting sanity per rank.
+-1 Ration
+-30% Stress taken from dungeon encounters.
+45 Torch
+A knight in rusted iron, and the gray wolf
+Absolute Zero Scepter
+Abyssal Gaze
+Abyssal Hellfire Greataxe
+Act I: The Sunken Crypt
+ACT I: THE SUNKEN CRYPT
+Act I: The Sunken Crypt (10 Rooms)
+Act II: The Blighted Catacombs (15 Rooms)
+Act III: Abyssal Cathedral (21 Rooms)
+Aegis of the Eclipse
+ALPHA HOWL
+Ambrosia Sanctuary Feast
+and the dead did not stay buried.
+ANVIL
+Anvil's Wrath
+APOTHECARY
+Applying Frost grants +4 Block.
+Ash Wisp
+Assassin Stiletto
+Astral Dragon-Fang
+at the edge of the dark.
+Balanced steel & shield specialist.
+Bearded Battleaxe
+Below the hamlet, the dungeon waits.
+Blademaster's Surge
+Blight & alchemy specialist.
+Blight Abomination
+Blight Alchemy
+Blight stacks spread to all enemies.
+BLIGHT SURGE -4!
+BLK
+Block)!
+BLOCKED
+blocked)!
+Blood Decanter
+BLOOD SCENT
+Blood Vial
+Blood-Ruby Ring
+Bloodmoon Greatsword
+Bone Charm
+Bone Sovereign
+Brass Censer
+Burn stacks deal +2 extra damage.
+but
+CAMP
+CAMPFIRE - REST & PREPARE
+Campfires restore +25% extra HP & Sanity.
+CampStatsRow
+card_
+Cathedral Tower Shield
+Chained Golem
+Chained Morningstar
+CHOOSE >
+CINDER BURN!
+Cinder Heart
+CLASS
+CLEARED  |  GOLD
+Come back with
+Crimson Chalice
+Crimson Greataxe
+Crimson Signet
+CRIT STRIKE!
+Crypt Stalker
+CURSED ANVIL — BLOOD FOR STEEL
+Dawnbreaker Greatsword
+DEFENSE
+DESCEND INTO ENDLESS ABYSS (FLOOR
+Discipline endures.
+DMG
+DREAD
+Dry rations for the dark ahead (+2 Rations).
+EAT RATION & REST
+Eldritch Void Crown-Staff
+Ember 2x Tile
+ember shards.
+ember shards. Tap again.
+emerges from the shadows!
+Endless Abyss — Floor
+Enemies start combat with 2 Curse.
+ENTRY
+Eternal Flame
+Eternal Sunfire Lantern
+EventStats
+Every 3rd merge strikes for 12 Lightning.
+EXECUTIONER +35%!
+Executioner's Edge
+FALLEN ON FLOOR
+fang.
+fang. Tap again.
+fang?
+Fate is forged, piece by piece.
+first.
+FLOOR
+for
+for 12 Lightning DMG!
+FORGE
+Forged
+Forged Surge! Next strike
+Frost Crystal
+Frostfire Twinblade
+Fully trained.
+Fully upgraded.
+Gain +3 Ember Shards for the Ashen Hamlet.
+Gain +35 Gold and +2 Rations.
+Gear
+Gilded Dragon Lance
+Gilded Greed
+Glacial Shroud
+Glacial Wand
+global_position:y
+GOLD
+Good. Mastery
+Gothic Plate
+Grave Ranger
+Gray Wolf
+Gray Wolf companion deals +50% Bite damage.
+Gray Wolf gains +4 Bite DMG for this run.
+Grimoire of Ash & Void
+GUARD
+Heal 3 HP whenever you inflict Bleed.
+Heal 35 HP and gain +10 Max HP for this run.
+Hearth's Mercy
+Hellfire Siege Crossbow
+High-crit ranged & Gray Wolf synergy.
+HP
+HP, -1 Ration
+I. The Burning Anvil
+Ice Shard
+id_a+id_b
+II
+II. The Gray Pack
+III
+III. Blood Moon Pact
+Immortal Heart-Phial
+Iron Band
+Iron Chainmail
+IRON FANGS
+Iron Hand Lantern
+Iron Kite Shield
+Iron Knight
+Iron Shortsword
+Ironclad Resolve
+IV
+IV. Eternal Vigil
+IX. Iron Bastion
+Keep the flame alive, seeker (+40 Torchlight).
+KENNEL
+Knight Longsword
+Learn
+Leather Vest
+LEAVE UNTOUCHED
+Lightning Scroll
+Linux
+LOCK
+LOCKED
+Locked Slot (Advance floor or Forge)
+LOOT
+macOS
+Martyr's Halo
+Martyr's Halo preserves your life with 15 HP!
+MARTYR'S HALO!
+Mastered.
+MASTERY
+Mastery
+Mastery Lv.
+MAX
+medal_
+Merchant's Favor
+MERGE
+MERGE FATE  •  FL
+merge_tier
+Molten Doom Maul
+Mythic Blight Elixir
+NameLbl
+Needs
+Obsidian Void Idol
+Obsidian War-Flail
+OFFENSE
+Only Ashen Hamlet still burns a fire
+OptionsBox
+Pack's Fury
+Pitch Torch
+PLACEHOLDER CUTSCENE
+Plague Alembic
+Plague Cultist
+Plague Doctor
+Plaguebringer Halberd
+Poison Vial
+PriceLbl
+Raises the Gray Wolf skill cap.
+rank
+Rations
+RATIONS
+Reaper's Toll
+Receive a Tier 2 Iron Kite Shield and +15 HP.
+Receive a Tier 3 Void Idol, but lose 20 Sanity.
+RELIC
+Relic gear
+Relic Seeker
+relics.
+REROLL
+Restore Torchlight to 100 and gain +20 Sanity.
+RETURN TO ASHEN HAMLET
+right at my counter!
+ROLL
+Rooms
+Runed Claymore
+Runed Repeater
+Rusty Knife
+Rusty Spear
+SACRIFICE 12 HP -> UPGRADE ITEM (+1 TIER
+Salted Ration
+SAN
+Sanguine Pact
+Sanity
+SANITY
+SceneStage
+SelectionFrame
+Shadow-Reaper Twinblade
+SHARPEN STEEL
+Shop rerolls cost 50% less Gold.
+SIPHON
+Skull Fetish
+SLAIN
+Slaying an enemy restores +10 Sanity.
+SOLD
+soul relics.
+Soul Siphon
+Soul-Reaper Flail
+Sovereign Bastion Shield
+Sovereign Dragon-Scale
+Sovereign Eclipse Talisman
+Spark Scroll
+Spiced Roast & Mead
+Spiked Flail
+Stale Bread
+Steel Arbalest
+Steel breaks.
+Steel Halberd
+STOKE TORCH
+Storm-Rune Grimoire
+Stormcaller Thunder Staff
+STRIKE
+strikes for
+Survive lethal blow once per run with 15 HP.
+Tap again to buy.
+Tap again.
+TAVERN
+Teach
+TEMPEST -12!
+Tempest Calling
+Tempest Calling strikes
+that would not leave his side.
+The hearths of the old kingdom went cold
+The wolf knows this one by heart.
+The wolf wants
+This Run
+Thunder-Cleaver
+Title
+TORCH
+Torchlight drains 35% slower.
+Training costs
+Unbroken Mind
+Upgrade
+Upgrade the Kennel to LV.
+V. Gilded Scales
+Venom Flask
+Venom Kris
+Venom-Bolt Arbalest
+VI. The Martyr's Crown
+VII. Whisper of the Void
+VIII. The Reaper's Toll
+WARD
+Windows
+Wise choice. Forge it well on your grid below.
+Woodcutter Axe
+Wooden Buckler
+Wooden Crossbow
+YOU
+You have nothing left to learn from me.
+You lack the coin.
+Your merge grid is full! Merge items below first.
+|  EMBERS
+|  SAN
+|  TORCH
+| BLK
+| DMG

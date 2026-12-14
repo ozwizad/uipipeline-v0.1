@@ -1,0 +1,192 @@
+{
+ "name": "battle",
+ "ref": "battle_ref.png",
+ "size": [
+  720,
+  1280
+ ],
+ "res_dir": "res://assets/ui/battle_ref",
+ "font_dir": "res://assets/fonts/battle_ref",
+ "slots": [
+  {
+   "id": "g",
+   "find": "^[\\d,.]+G$",
+   "align": "left",
+   "_ref_text": "85G",
+   "_count": 4,
+   "_boxes": [
+    [
+     643,
+     24,
+     691,
+     49
+    ],
+    [
+     314,
+     1024,
+     364,
+     1053
+    ],
+    [
+     185,
+     1025,
+     235,
+     1051
+    ],
+    [
+     442,
+     1025,
+     495,
+     1051
+    ]
+   ]
+  },
+  {
+   "id": "num",
+   "find": "^[\\d,.]+$",
+   "align": "left",
+   "_ref_text": "4",
+   "near": [
+    664,
+    54,
+    696,
+    90
+   ],
+   "_boxes": [
+    [
+     673,
+     63,
+     687,
+     81
+    ]
+   ]
+  },
+  {
+   "id": "x",
+   "find": "^[\\d,.]+X$",
+   "align": "left",
+   "_ref_text": "2X",
+   "near": [
+    417,
+    629,
+    479,
+    685
+   ],
+   "_boxes": [
+    [
+     431,
+     643,
+     465,
+     671
+    ]
+   ]
+  },
+  {
+   "id": "rollg",
+   "find": "^ROLL\\s?[\\d,.]+G$",
+   "align": "left",
+   "_ref_text": "ROLL 8G",
+   "near": [
+    36,
+    1198,
+    189,
+    1255
+   ],
+   "_boxes": [
+    [
+     50,
+     1212,
+     175,
+     1241
+    ]
+   ]
+  }
+ ],
+ "_bars_suggested": [
+  {
+   "id": "bar0",
+   "near": [
+    [
+     69,
+     21,
+     386,
+     54
+    ]
+   ]
+  },
+  {
+   "id": "bar1",
+   "near": [
+    [
+     461,
+     163,
+     495,
+     184
+    ]
+   ]
+  }
+ ],
+ "taps": [
+  {
+   "id": "lock",
+   "rects": [
+    [
+     230,
+     1200,
+     343,
+     1256
+    ]
+   ],
+   "_label": "LOCK"
+  },
+  {
+   "id": "sell",
+   "rects": [
+    [
+     377,
+     1199,
+     491,
+     1256
+    ]
+   ],
+   "_label": "SELL"
+  },
+  {
+   "id": "strike",
+   "rects": [
+    [
+     525,
+     1199,
+     689,
+     1256
+    ]
+   ],
+   "_label": "STRIKE"
+  }
+ ],
+ "_static_text": [
+  "HP",
+  "TORCH",
+  "SANITY",
+  "MERGE FATE",
+  "Bone Sovereign",
+  "HP",
+  "Iron Knight",
+  "LOCK",
+  "SELL",
+  "STRIKE"
+ ],
+ "_todo": [
+  "check battle_draft.png; delete slots that never change",
+  "add bars / sprites / taps / select_frames by hand (see hamlet.json, barracks.json)",
+  "same live value in several places -> merge into one slot id"
+ ],
+ "erase": [
+  {
+   "gemini_star": [
+    608,
+    1173
+   ]
+  }
+ ]
+}

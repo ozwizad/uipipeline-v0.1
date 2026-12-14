@@ -1,0 +1,135 @@
+{
+ "name": "tavern",
+ "ref": "tavern_ref.png",
+ "size": [
+  720,
+  1280
+ ],
+ "res_dir": "res://assets/ui/tavern_ref",
+ "font_dir": "res://assets/fonts/tavern_ref",
+ "slots": [
+  {
+   "id": "codex",
+   "find": "^CODEX\\s?[\\d,.]+/[\\d,.]+$",
+   "align": "left",
+   "_ref_text": "CODEX 42/72",
+   "near": [
+    431,
+    10,
+    702,
+    79
+   ],
+   "_boxes": [
+    [
+     448,
+     27,
+     685,
+     62
+    ]
+   ]
+  },
+  {
+   "id": "dmgbonus",
+   "find": "^\\+[\\d,.]+%\\s?DMG\\s?BONUS$",
+   "align": "left",
+   "_ref_text": "+20% DMG BONUS",
+   "near": [
+    253,
+    501,
+    475,
+    546
+   ],
+   "_boxes": [
+    [
+     264,
+     512,
+     464,
+     535
+    ]
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "quote",
+   "area": [
+    329,
+    189,
+    639,
+    290
+   ],
+   "align": "left",
+   "_ref_text": "Rest your bones. The / abyss can wait."
+  },
+  {
+   "id": "text1",
+   "area": [
+    308,
+    986,
+    457,
+    1049
+   ],
+   "align": "left",
+   "_ref_text": "+15 Sanity"
+  }
+ ],
+ "taps": [
+  {
+   "id": "upgrade",
+   "rects": [
+    [
+     59,
+     1165,
+     331,
+     1241
+    ]
+   ],
+   "_label": "UPGRADE"
+  },
+  {
+   "id": "leave",
+   "rects": [
+    [
+     389,
+     1165,
+     661,
+     1241
+    ]
+   ],
+   "_label": "LEAVE"
+  },
+  {
+   "id": "tavern",
+   "rects": [
+    [
+     44,
+     1189,
+     321,
+     1254
+    ]
+   ],
+   "_label": "TAVERN"
+  }
+ ],
+ "_static_text": [
+  "THE HEARTH",
+  "FORGE CODEX",
+  "MEND SANITY",
+  "UPGRADE",
+  "LEAVE",
+  "TAVERN"
+ ],
+ "_todo": [
+  "check tavern_draft.png; delete slots that never change",
+  "add bars / sprites / taps / select_frames by hand (see hamlet.json, barracks.json)",
+  "same live value in several places -> merge into one slot id"
+ ],
+ "erase": [
+  {
+   "gemini_star": [
+    608,
+    1173
+   ]
+  }
+ ]
+}

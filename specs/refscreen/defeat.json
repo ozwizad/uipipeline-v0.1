@@ -1,0 +1,43 @@
+{
+ "name": "defeat",
+ "ref": "defeat_ref.png",
+ "size": [
+  720,
+  1280
+ ],
+ "res_dir": "res://assets/ui/defeat_ref",
+ "font_dir": "res://assets/fonts/defeat_ref",
+ "slots": [],
+ "taps": [
+  {
+   "id": "riseagain",
+   "rects": [
+    [
+     151,
+     1092,
+     570,
+     1183
+    ]
+   ],
+   "_label": "RISE AGAIN"
+  }
+ ],
+ "_static_text": [
+  "DEFEAT",
+  "RISE AGAIN",
+  "IIm"
+ ],
+ "_todo": [
+  "check defeat_draft.png; delete slots that never change",
+  "add bars / sprites / taps / select_frames by hand (see hamlet.json, barracks.json)",
+  "same live value in several places -> merge into one slot id"
+ ],
+ "erase": [
+  {
+   "gemini_star": [
+    608,
+    1173
+   ]
+  }
+ ]
+}

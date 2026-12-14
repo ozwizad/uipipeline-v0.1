@@ -1,0 +1,247 @@
+{
+ "name": "barracks",
+ "ref": "barracks_ref.png",
+ "size": [
+  720,
+  1280
+ ],
+ "res_dir": "res://assets/ui/barracks_ref",
+ "font_dir": "res://assets/fonts/barracks_ref",
+ "slots": [
+  {
+   "id": "num",
+   "find": "^[\\d,.]+$",
+   "align": "left",
+   "_ref_text": "15",
+   "_count": 2,
+   "_boxes": [
+    [
+     532,
+     31,
+     575,
+     66
+    ],
+    [
+     659,
+     32,
+     684,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "ironfang",
+   "find": "^IRON\\s?FANGS\\s?LV\\.\\s?[\\d,.]+$",
+   "align": "left",
+   "_ref_text": "IRON FANGS LV. 2",
+   "near": [
+    246,
+    966,
+    501,
+    1030
+   ],
+   "_boxes": [
+    [
+     262,
+     982,
+     485,
+     1014
+    ]
+   ]
+  },
+  {
+   "id": "num2",
+   "find": "^[\\d,.]+/[\\d,.]+$",
+   "align": "left",
+   "_ref_text": "1/2",
+   "near": [
+    518,
+    979,
+    576,
+    1023
+   ],
+   "_boxes": [
+    [
+     529,
+     990,
+     565,
+     1012
+    ]
+   ]
+  },
+  {
+   "id": "num3",
+   "find": "^\\+/[\\d,.]+$",
+   "align": "left",
+   "_ref_text": "+/30",
+   "near": [
+    572,
+    1009,
+    663,
+    1065
+   ],
+   "_boxes": [
+    [
+     586,
+     1023,
+     649,
+     1051
+    ]
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "quote",
+   "area": [
+    358,
+    262,
+    639,
+    363
+   ],
+   "align": "left",
+   "_ref_text": "Steel breaks. / Discipline endures."
+  }
+ ],
+ "bars": [
+  {
+   "id": "bar0",
+   "near": [
+    [
+     56,
+     789,
+     223,
+     817
+    ],
+    [
+     278,
+     789,
+     444,
+     817
+    ],
+    [
+     500,
+     789,
+     666,
+     817
+    ]
+   ]
+  },
+  {
+   "id": "bar1",
+   "near": [
+    [
+     263,
+     1021,
+     564,
+     1054
+    ]
+   ]
+  }
+ ],
+ "taps": [
+  {
+   "id": "ironknight",
+   "rects": [
+    [
+     46,
+     523,
+     233,
+     566
+    ]
+   ],
+   "_label": "IRON KNIGHT"
+  },
+  {
+   "id": "plaguedoct",
+   "rects": [
+    [
+     265,
+     523,
+     456,
+     566
+    ]
+   ],
+   "_label": "PLAGUE DOCTOR"
+  },
+  {
+   "id": "graverange",
+   "rects": [
+    [
+     487,
+     523,
+     677,
+     566
+    ]
+   ],
+   "_label": "GRAVE RANGER"
+  },
+  {
+   "id": "graywolfke",
+   "rects": [
+    [
+     238,
+     894,
+     677,
+     954
+    ]
+   ],
+   "_label": "GRAY WOLF KENNEL"
+  },
+  {
+   "id": "trainhero",
+   "rects": [
+    [
+     55,
+     1152,
+     333,
+     1226
+    ]
+   ],
+   "_label": "TRAIN HERO"
+  },
+  {
+   "id": "leave",
+   "rects": [
+    [
+     386,
+     1152,
+     666,
+     1226
+    ]
+   ],
+   "_label": "LEAVE"
+  }
+ ],
+ "icons": [
+  {
+   "id": "fang",
+   "rect": [
+    606,
+    28,
+    652,
+    72
+   ],
+   "_kit": "barracks_fang"
+  }
+ ],
+ "_static_text": [
+  "BARRACKS",
+  "Barracks Commander",
+  "IRON KNIGHT",
+  "PLAGUE DOCTOR",
+  "GRAVE RANGER",
+  "Mastery Lv.",
+  "Mastery Lv.",
+  "Mastery Lv.",
+  "GRAY WOLF KENNEL",
+  "TRAIN HERO",
+  "LEAVE"
+ ],
+ "_todo": [
+  "check barracks_draft.png; delete slots that never change",
+  "add bars / sprites / taps / select_frames by hand (see hamlet.json, barracks.json)",
+  "same live value in several places -> merge into one slot id"
+ ],
+ "_note": "draft output, unedited: guards the draft path"
+}

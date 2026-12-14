@@ -1,0 +1,10 @@
+{
+ "_about": "Everything Merge Fate-specific. A spec says \"profile\": \"merge_fate\"; spec keys override these.",
+ "name": "merge_fate",
+ "size": [720, 1280],
+ "kit": "refkit",
+ "lexicon": "lexicon.txt",
+ "glyph_extra": ["glyphs/glyph_price"],
+ "language": "en",
+ "notes": "Darkest Dungeon look; every Label outline_size 0 + transparent shadow; game text 100% English"
+}

@@ -1,0 +1,43 @@
+{
+ "name": "victory",
+ "ref": "victory_ref.png",
+ "size": [
+  720,
+  1280
+ ],
+ "res_dir": "res://assets/ui/victory_ref",
+ "font_dir": "res://assets/fonts/victory_ref",
+ "slots": [],
+ "taps": [
+  {
+   "id": "returntoha",
+   "rects": [
+    [
+     126,
+     1081,
+     586,
+     1191
+    ]
+   ],
+   "_label": "RETURN TO HAMLET"
+  }
+ ],
+ "_static_text": [
+  "VICTORY",
+  "RETURN TO HAMLET",
+  "T"
+ ],
+ "_todo": [
+  "check victory_draft.png; delete slots that never change",
+  "add bars / sprites / taps / select_frames by hand (see hamlet.json, barracks.json)",
+  "same live value in several places -> merge into one slot id"
+ ],
+ "erase": [
+  {
+   "gemini_star": [
+    608,
+    1173
+   ]
+  }
+ ]
+}

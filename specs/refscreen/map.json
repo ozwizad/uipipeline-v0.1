@@ -1,0 +1,320 @@
+{
+ "name": "map",
+ "ref": "map_ref.png",
+ "size": [
+  720,
+  1280
+ ],
+ "res_dir": "res://assets/ui/map_ref",
+ "font_dir": "res://assets/fonts/map_ref",
+ "slots": [
+  {
+   "id": "title",
+   "find": "^ACT",
+   "only_learned": true,
+   "synth_ttf": "GrenzeGotisch-w600.ttf",
+   "learn_from": [
+    "title"
+   ],
+   "pad": [
+    12,
+    6,
+    12,
+    6
+   ]
+  },
+  {
+   "id": "hp",
+   "rects": [
+    [
+     92,
+     194,
+     167,
+     225
+    ]
+   ],
+   "sample": "74 / 90"
+  },
+  {
+   "id": "sanity",
+   "rects": [
+    [
+     231,
+     195,
+     314,
+     226
+    ]
+   ],
+   "sample": "58 / 100"
+  },
+  {
+   "id": "torch",
+   "rects": [
+    [
+     374,
+     193,
+     427,
+     225
+    ]
+   ],
+   "sample": "85%"
+  },
+  {
+   "id": "gold",
+   "rects": [
+    [
+     492,
+     192,
+     557,
+     230
+    ]
+   ],
+   "sample": "1,320"
+  },
+  {
+   "id": "rations",
+   "find": "^\\d+$",
+   "near": [
+    625,
+    190,
+    665,
+    230
+   ],
+   "sample": "6"
+  },
+  {
+   "id": "nlabel",
+   "rects": [
+    [
+     305,
+     422,
+     405,
+     446
+    ],
+    [
+     200,
+     535,
+     300,
+     559
+    ],
+    [
+     418,
+     535,
+     518,
+     559
+    ],
+    [
+     107,
+     667,
+     207,
+     691
+    ],
+    [
+     309,
+     665,
+     409,
+     689
+    ],
+    [
+     509,
+     665,
+     609,
+     689
+    ],
+    [
+     107,
+     802,
+     207,
+     826
+    ],
+    [
+     305,
+     806,
+     405,
+     830
+    ],
+    [
+     509,
+     802,
+     609,
+     826
+    ],
+    [
+     201,
+     932,
+     301,
+     956
+    ],
+    [
+     418,
+     932,
+     518,
+     956
+    ],
+    [
+     305,
+     1052,
+     405,
+     1076
+    ]
+   ],
+   "samples": [
+    "BOSS",
+    "CAMP",
+    "COMBAT",
+    "ELITE",
+    "SHRINE",
+    "MYSTERY",
+    "CAMP",
+    "COMBAT",
+    "MERCHANT",
+    "COMBAT",
+    "MYSTERY",
+    "YOU"
+   ],
+   "learn_from": [
+    "title"
+   ],
+   "only_learned": true,
+   "synth_ttf": "GrenzeGotisch-w600.ttf",
+   "outline_px": 1
+  }
+ ],
+ "sprites": [
+  {
+   "id": "node",
+   "names": [
+    "boss",
+    "camp",
+    "combat",
+    "elite",
+    "shrine",
+    "mystery",
+    "camp2",
+    "combat2",
+    "merchant",
+    "combat3",
+    "mystery2",
+    "you"
+   ],
+   "circles": [
+    [
+     355,
+     385
+    ],
+    [
+     250,
+     507
+    ],
+    [
+     468,
+     507
+    ],
+    [
+     157,
+     639
+    ],
+    [
+     359,
+     637
+    ],
+    [
+     559,
+     637
+    ],
+    [
+     157,
+     774
+    ],
+    [
+     355,
+     778
+    ],
+    [
+     559,
+     774
+    ],
+    [
+     251,
+     904
+    ],
+    [
+     468,
+     904
+    ],
+    [
+     355,
+     1023
+    ]
+   ],
+   "r": 50,
+   "clean_text": true
+  }
+ ],
+ "strips": [
+  {
+   "id": "path",
+   "rect": [
+    207,
+    624,
+    259,
+    652
+   ],
+   "clean_text": true
+  }
+ ],
+ "patch": [
+  {
+   "rect": [
+    70,
+    300,
+    650,
+    1095
+   ],
+   "from": "map_bg_clean.png",
+   "feather": 14
+  }
+ ],
+ "taps": [
+  {
+   "id": "zoomout",
+   "rects": [
+    [
+     138,
+     1178,
+     230,
+     1252
+    ]
+   ],
+   "art": true
+  },
+  {
+   "id": "center",
+   "rects": [
+    [
+     256,
+     1178,
+     466,
+     1252
+    ]
+   ],
+   "art": true
+  },
+  {
+   "id": "zoomin",
+   "rects": [
+    [
+     488,
+     1178,
+     582,
+     1252
+    ]
+   ],
+   "art": true
+  }
+ ],
+ "glyph_extra": [
+  "../../kits/merge_fate/glyphs/glyph_price"
+ ],
+ "charset": "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789.:/+-%(),'"
+}

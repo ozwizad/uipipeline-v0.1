@@ -1,0 +1,153 @@
+{
+ "name": "campfire",
+ "ref": "campfire_ref.png",
+ "size": [
+  720,
+  1280
+ ],
+ "res_dir": "res://assets/ui/campfire_ref",
+ "font_dir": "res://assets/fonts/campfire_ref",
+ "slots": [
+  {
+   "id": "num",
+   "find": "^[\\d,.]+/[\\d,.]+$",
+   "align": "left",
+   "_ref_text": "84/120",
+   "_count": 2,
+   "_boxes": [
+    [
+     145,
+     229,
+     207,
+     249
+    ],
+    [
+     279,
+     229,
+     341,
+     249
+    ]
+   ]
+  },
+  {
+   "id": "num2",
+   "find": "^[\\d,.]+%$",
+   "align": "left",
+   "_ref_text": "42%",
+   "near": [
+    416,
+    221,
+    472,
+    257
+   ],
+   "_boxes": [
+    [
+     425,
+     230,
+     463,
+     248
+    ]
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "quote",
+   "area": [
+    524,
+    215,
+    631,
+    263
+   ],
+   "align": "left",
+   "_ref_text": "x4 Rations"
+  },
+  {
+   "id": "text1",
+   "area": [
+    242,
+    772,
+    497,
+    837
+   ],
+   "align": "left",
+   "_ref_text": "+35 HP, +20 Sanity"
+  },
+  {
+   "id": "text2",
+   "area": [
+    244,
+    944,
+    528,
+    1006
+   ],
+   "align": "left",
+   "_ref_text": "+40 Torch, +15 Sanity"
+  },
+  {
+   "id": "text3",
+   "area": [
+    245,
+    1118,
+    538,
+    1175
+   ],
+   "align": "left",
+   "_ref_text": "+20% DMG Next Fight"
+  }
+ ],
+ "_bars_suggested": [
+  {
+   "id": "bar0",
+   "near": [
+    [
+     121,
+     707,
+     220,
+     728
+    ]
+   ]
+  }
+ ],
+ "taps": [
+  {
+   "id": "stoketorch",
+   "rects": [
+    [
+     235,
+     888,
+     614,
+     1017
+    ]
+   ],
+   "_label": "STOKE TORCH"
+  },
+  {
+   "id": "sharpenste",
+   "rects": [
+    [
+     235,
+     1059,
+     614,
+     1189
+    ]
+   ],
+   "_label": "SHARPEN STEEL"
+  }
+ ],
+ "_static_text": [
+  "CAMPFIRE -REST & PREPARE",
+  "HP",
+  "SANITY",
+  "RATIONS",
+  "TORCH",
+  "EAT RATION & REST",
+  "STOKE TORCH",
+  "SHARPEN STEEL"
+ ],
+ "_todo": [
+  "check campfire_draft.png; delete slots that never change",
+  "add bars / sprites / taps / select_frames by hand (see hamlet.json, barracks.json)",
+  "same live value in several places -> merge into one slot id"
+ ]
+}

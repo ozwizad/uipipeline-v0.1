@@ -1,0 +1,127 @@
+{
+ "name": "merge_fate",
+ "sheets": [
+  {
+   "file": "sheet.png",
+   "items_region": [
+    0,
+    0,
+    1752,
+    1700
+   ],
+   "items": [
+    "title_plate",
+    "stat_bar",
+    "card_panel",
+    "medallion",
+    "btn_normal",
+    "btn_hover",
+    "btn_pressed",
+    "btn_disabled",
+    "icon_button",
+    "trough_long",
+    "fill_red_short",
+    "fill_violet_short",
+    "fill_amber_short"
+   ],
+   "glyph_region": [
+    0,
+    1700,
+    1752,
+    2336
+   ],
+   "glyph_rows": [
+    "ABCDEFGHIJKLM",
+    "NOPQRSTUVWXYZ",
+    "0123456789",
+    "%&+-/:,.()[]>"
+   ]
+  },
+  {
+   "file": "lower_v1.png",
+   "glyph_region": [
+    0,
+    150,
+    2720,
+    420
+   ],
+   "glyph_rows": [
+    "abcdefghijklmnopqrstuvwxyz"
+   ]
+  },
+  {
+   "file": "bars_v2.png",
+   "items_region": [
+    0,
+    400,
+    2720,
+    1530
+   ],
+   "items": [
+    "bar_empty",
+    "bar_red",
+    "bar_violet",
+    "bar_amber"
+   ]
+  }
+ ],
+ "font_cap_px": 48,
+ "scale": 0.42,
+ "button": [
+  "btn_normal",
+  "btn_hover",
+  "btn_pressed",
+  "btn_disabled"
+ ],
+ "bars": {
+  "empty": "bar_empty",
+  "fills": [
+   "bar_red",
+   "bar_violet",
+   "bar_amber"
+  ]
+ },
+ "demo": {
+  "panels": [
+   "title_plate",
+   "stat_bar",
+   "card_panel",
+   "medallion"
+  ],
+  "titles": {
+   "title_plate": "KUTSAMANI SEÇ",
+   "card_panel": "Şövalye Gücü"
+  },
+  "buttons": [
+   [
+    "SEÇ >",
+    false
+   ],
+   [
+    "YENİLE",
+    false
+   ],
+   [
+    "KİLİTLİ",
+    true
+   ]
+  ],
+  "sample_text": "Saldıranları 15 ateş hasarıyla yakar. Çığ gibi güç: İğneli zırh, ışık ve öfke (50 ALTIN)",
+  "panel_width": {
+   "title_plate": 600,
+   "card_panel": 660,
+   "stat_bar": 660,
+   "medallion": 150
+  }
+ },
+ "fixed": [
+  "stat_bar",
+  "medallion",
+  "icon_button",
+  "trough_long",
+  "fill_red_short",
+  "fill_violet_short",
+  "fill_amber_short"
+ ],
+ "font_size": 26
+}

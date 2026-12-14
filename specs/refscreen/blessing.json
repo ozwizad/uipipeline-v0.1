@@ -1,0 +1,170 @@
+{
+ "name": "blessing",
+ "ref": "blessing_ref.png",
+ "size": [
+  720,
+  1280
+ ],
+ "res_dir": "res://assets/ui/blessing_ref",
+ "font_dir": "res://assets/fonts/blessing_ref",
+ "slots": [
+  {
+   "id": "rerollgo",
+   "find": "^REROLL\\([\\d,.]+GOLD\\)$",
+   "align": "left",
+   "_ref_text": "REROLL(50GOLD)",
+   "near": [
+    257,
+    1194,
+    461,
+    1246
+   ],
+   "_boxes": [
+    [
+     270,
+     1207,
+     448,
+     1233
+    ]
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "quote",
+   "area": [
+    234,
+    500,
+    482,
+    576
+   ],
+   "align": "left",
+   "_ref_text": "+25% Damage Reduction / while below 50% Health"
+  },
+  {
+   "id": "text1",
+   "area": [
+    235,
+    758,
+    477,
+    808
+   ],
+   "align": "left",
+   "_ref_text": "+30% Critical Chance on"
+  },
+  {
+   "id": "text2",
+   "area": [
+    234,
+    1014,
+    483,
+    1092
+   ],
+   "align": "left",
+   "_ref_text": "Burn attackers for 15 Fire / Damage when struck"
+  }
+ ],
+ "_bars_suggested": [
+  {
+   "id": "bar0",
+   "near": [
+    [
+     341,
+     74,
+     389,
+     99
+    ]
+   ]
+  },
+  {
+   "id": "bar1",
+   "near": [
+    [
+     440,
+     636,
+     495,
+     659
+    ]
+   ]
+  },
+  {
+   "id": "bar2",
+   "near": [
+    [
+     1,
+     1016,
+     33,
+     1037
+    ]
+   ]
+  }
+ ],
+ "taps": [
+  {
+   "id": "chooseyour",
+   "rects": [
+    [
+     124,
+     211,
+     596,
+     290
+    ]
+   ],
+   "_label": "CHOOSE YOUR BLESSING"
+  },
+  {
+   "id": "choose",
+   "rects": [
+    [
+     509,
+     485,
+     630,
+     525
+    ]
+   ],
+   "_label": "CHOOSE >"
+  },
+  {
+   "id": "choose2",
+   "rects": [
+    [
+     496,
+     729,
+     644,
+     797
+    ]
+   ],
+   "_label": "CHOOSE"
+  },
+  {
+   "id": "choose3",
+   "rects": [
+    [
+     496,
+     987,
+     643,
+     1054
+    ]
+   ],
+   "_label": "CHOOSE"
+  }
+ ],
+ "_static_text": [
+  "CHOOSE YOUR BLESSING",
+  "IRON RESOLVE",
+  "[DEFENSE]",
+  "CHOOSE >",
+  "WOLF FURY",
+  "[OFFENSE]",
+  "CHOOSE",
+  "Melee Attacks",
+  "EMBER WARD",
+  "[WARD]",
+  "CHOOSE"
+ ],
+ "_todo": [
+  "check blessing_draft.png; delete slots that never change",
+  "add bars / sprites / taps / select_frames by hand (see hamlet.json, barracks.json)",
+  "same live value in several places -> merge into one slot id"
+ ]
+}

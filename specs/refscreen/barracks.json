@@ -1,0 +1,231 @@
+{
+ "name": "barracks",
+ "ref": "barracks_ref.png",
+ "size": [
+  720,
+  1280
+ ],
+ "res_dir": "res://assets/ui/barracks_ref",
+ "font_dir": "res://assets/fonts/barracks_ref",
+ "slots": [
+  {
+   "id": "relic",
+   "find": "^\\d+$",
+   "near": [
+    520,
+    25,
+    585,
+    75
+   ],
+   "align": "left"
+  },
+  {
+   "id": "fang",
+   "find": "^\\d+$",
+   "near": [
+    650,
+    25,
+    700,
+    75
+   ],
+   "align": "left",
+   "sample": "8"
+  },
+  {
+   "id": "mastery",
+   "find": "^Mastery"
+  },
+  {
+   "id": "wskill",
+   "find": "^IRON FANGS",
+   "align": "left"
+  },
+  {
+   "id": "wrank",
+   "rects": [
+    [
+     527,
+     988,
+     567,
+     1013
+    ]
+   ],
+   "sample": "1/2"
+  },
+  {
+   "id": "wcost",
+   "find": "^\\+/30$",
+   "align": "center"
+  }
+ ],
+ "bars": [
+  {
+   "id": "mbar",
+   "near": [
+    [
+     38,
+     788,
+     224,
+     814
+    ],
+    [
+     258,
+     788,
+     444,
+     814
+    ],
+    [
+     480,
+     788,
+     666,
+     814
+    ]
+   ]
+  },
+  {
+   "id": "kbar",
+   "near": [
+    [
+     258,
+     1015,
+     568,
+     1052
+    ]
+   ]
+  }
+ ],
+ "erase": [
+  {
+   "sparkle": [
+    607,
+    1167,
+    24
+   ]
+  }
+ ],
+ "select_frames": [
+  {
+   "id": "card",
+   "cards": [
+    [
+     28,
+     505,
+     250,
+     875
+    ],
+    [
+     252,
+     510,
+     468,
+     868
+    ],
+    [
+     474,
+     510,
+     690,
+     868
+    ]
+   ],
+   "selected": 0,
+   "donor": 1
+  }
+ ],
+ "taps": [
+  {
+   "id": "card",
+   "rects": [
+    [
+     38,
+     516,
+     240,
+     860
+    ],
+    [
+     260,
+     517,
+     459,
+     860
+    ],
+    [
+     482,
+     518,
+     681,
+     860
+    ]
+   ]
+  },
+  {
+   "id": "wolf",
+   "rects": [
+    [
+     40,
+     880,
+     560,
+     1090
+    ]
+   ]
+  },
+  {
+   "id": "wup",
+   "rects": [
+    [
+     580,
+     975,
+     670,
+     1060
+    ]
+   ]
+  },
+  {
+   "id": "train",
+   "rects": [
+    [
+     42,
+     1140,
+     346,
+     1236
+    ]
+   ],
+   "art": true
+  },
+  {
+   "id": "leave",
+   "rects": [
+    [
+     374,
+     1140,
+     680,
+     1236
+    ]
+   ],
+   "art": true
+  }
+ ],
+ "glyph_extra": [
+  "../../kits/merge_fate/glyphs/glyph_price"
+ ],
+ "charset": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.:/+-%()",
+ "icons": [
+  {
+   "id": "fang",
+   "rect": [
+    606,
+    28,
+    652,
+    72
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "quote",
+   "area": [
+    360,
+    255,
+    650,
+    365
+   ],
+   "align": "left"
+  }
+ ]
+}

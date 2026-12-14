@@ -1,0 +1,109 @@
+{
+ "screen": "TarotOverlay",
+ "ref": "assets/ui/screens/tarot_ref.png",
+ "bg": "assets/ui/screens/tarot_bg_clean.png",
+ "elements": [
+  {
+   "id": "banner",
+   "type": "sprite",
+   "box": [
+    20,
+    80,
+    700,
+    235
+   ],
+   "texts": "title",
+   "grabcut": {
+    "inner": [
+     0.04,
+     0.1,
+     0.96,
+     0.9
+    ],
+    "sure": [
+     0.2,
+     0.3,
+     0.8,
+     0.7
+    ]
+   }
+  },
+  {
+   "id": "card_left",
+   "type": "quad",
+   "points": [
+    [
+     18,
+     507
+    ],
+    [
+     240,
+     482
+    ],
+    [
+     298,
+     895
+    ],
+    [
+     72,
+     930
+    ]
+   ]
+  },
+  {
+   "id": "card_right",
+   "type": "quad",
+   "points": [
+    [
+     482,
+     482
+    ],
+    [
+     703,
+     508
+    ],
+    [
+     655,
+     928
+    ],
+    [
+     424,
+     895
+    ]
+   ]
+  },
+  {
+   "id": "card_mid",
+   "type": "quad",
+   "points": [
+    [
+     247,
+     427
+    ],
+    [
+     478,
+     427
+    ],
+    [
+     478,
+     856
+    ],
+    [
+     247,
+     856
+    ]
+   ]
+  },
+  {
+   "id": "seal",
+   "type": "button",
+   "box": [
+    172,
+    1078,
+    548,
+    1212
+   ],
+   "role": "seal"
+  }
+ ]
+}

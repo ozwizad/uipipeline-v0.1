@@ -1,0 +1,103 @@
+{
+ "screen": "DungeonMap",
+ "ref": "assets/ui/screens/map_ref.png",
+ "bg": "assets/ui/screens/map_bg_clean.png",
+ "elements": [
+  {
+   "id": "title",
+   "type": "plate",
+   "box": [
+    100,
+    27,
+    627,
+    133
+   ],
+   "texts": "title"
+  },
+  {
+   "id": "stats",
+   "type": "image",
+   "box": [
+    33,
+    144,
+    687,
+    248
+   ],
+   "texts": "stat",
+   "merge": false
+  },
+  {
+   "id": "bottom_bar",
+   "type": "plate",
+   "box": [
+    0,
+    1158,
+    720,
+    1280
+   ]
+  },
+  {
+   "id": "nodes",
+   "type": "circles",
+   "region": [
+    60,
+    230,
+    680,
+    1110
+   ],
+   "radius": [
+    30,
+    48
+   ],
+   "scale": 1.2,
+   "label_role": "node_label"
+  },
+  {
+   "id": "btn_minus",
+   "type": "button",
+   "box": [
+    141,
+    1181,
+    226,
+    1253
+   ],
+   "text": "-",
+   "role": "button",
+   "text_box": [
+    165,
+    1195,
+    205,
+    1235
+   ]
+  },
+  {
+   "id": "btn_center",
+   "type": "button",
+   "box": [
+    256,
+    1180,
+    464,
+    1256
+   ],
+   "role": "button"
+  },
+  {
+   "id": "btn_plus",
+   "type": "button",
+   "box": [
+    493,
+    1181,
+    583,
+    1253
+   ],
+   "text": "+",
+   "role": "button",
+   "text_box": [
+    510,
+    1195,
+    565,
+    1235
+   ]
+  }
+ ]
+}

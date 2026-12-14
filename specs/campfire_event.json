@@ -1,0 +1,91 @@
+{
+ "screen": "CampfireEvent",
+ "ref": "assets/ui/screens/campfire_ref.png",
+ "bg": "assets/ui/screens/campfire_bg_clean.png",
+ "elements": [
+  {
+   "id": "header",
+   "type": "plate",
+   "box": [
+    114,
+    94,
+    606,
+    178
+   ],
+   "texts": "title"
+  },
+  {
+   "id": "stats",
+   "type": "image",
+   "box": [
+    86,
+    194,
+    634,
+    266
+   ],
+   "texts": "stat",
+   "merge": false,
+   "children": [
+    {
+     "id": "hp_bar",
+     "type": "bar",
+     "box": [
+      141,
+      227,
+      219,
+      249
+     ]
+    },
+    {
+     "id": "sanity_bar",
+     "type": "bar",
+     "box": [
+      274,
+      227,
+      352,
+      249
+     ]
+    },
+    {
+     "id": "torch_bar",
+     "type": "bar",
+     "box": [
+      406,
+      227,
+      484,
+      249
+     ]
+    }
+   ]
+  },
+  {
+   "id": "option",
+   "type": "panel",
+   "box": [
+    90,
+    876,
+    630,
+    1028
+   ],
+   "repeat": "find",
+   "max_dist": 0.2,
+   "ring": 16,
+   "texts": [
+    "option_name",
+    "option_desc"
+   ],
+   "children": [
+    {
+     "id": "option_icon",
+     "type": "icon",
+     "box": [
+      106,
+      888,
+      232,
+      1012
+     ]
+    }
+   ]
+  }
+ ]
+}

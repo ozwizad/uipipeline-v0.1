@@ -1,0 +1,270 @@
+{
+ "screen": "MerchantMarket",
+ "ref": "assets/ui/screens/merchant_ref.png",
+ "elements": [
+  {
+   "id": "topbar",
+   "type": "plate",
+   "box": [
+    10,
+    8,
+    710,
+    104
+   ],
+   "texts": "title",
+   "children": [
+    {
+     "id": "gold_pill",
+     "type": "panel",
+     "box": [
+      536,
+      28,
+      692,
+      88
+     ],
+     "texts": "stat",
+     "children": [
+      {
+       "id": "gold_icon",
+       "type": "icon",
+       "box": [
+        552,
+        36,
+        598,
+        82
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "portrait",
+   "type": "image",
+   "box": [
+    50,
+    186,
+    246,
+    384
+   ]
+  },
+  {
+   "id": "quote",
+   "type": "panel",
+   "box": [
+    272,
+    254,
+    676,
+    384
+   ],
+   "texts": "desc",
+   "margins": [
+    30,
+    26,
+    30,
+    26
+   ]
+  },
+  {
+   "id": "shop_panel",
+   "type": "panel",
+   "box": [
+    30,
+    398,
+    690,
+    830
+   ],
+   "texts": "title",
+   "margins": [
+    30,
+    30,
+    30,
+    30
+   ],
+   "children": [
+    {
+     "id": "card",
+     "type": "panel",
+     "box": [
+      48,
+      458,
+      246,
+      708
+     ],
+     "repeat": "find",
+     "texts": [
+      "stat"
+     ],
+     "margins": [
+      40,
+      40,
+      40,
+      40
+     ],
+     "children": [
+      {
+       "id": "card_icon",
+       "type": "icon",
+       "box": [
+        100,
+        500,
+        214,
+        640
+       ]
+      },
+      {
+       "id": "price_tag",
+       "type": "plate",
+       "box": [
+        160,
+        630,
+        246,
+        672
+       ],
+       "texts": "stat"
+      },
+      {
+       "id": "lock",
+       "type": "button",
+       "box": [
+        88,
+        668,
+        206,
+        720
+       ],
+       "role": "button"
+      }
+     ]
+    },
+    {
+     "id": "rations",
+     "type": "button",
+     "box": [
+      46,
+      742,
+      354,
+      822
+     ],
+     "role": "button",
+     "children": [
+      {
+       "id": "rations_icon",
+       "type": "icon",
+       "box": [
+        52,
+        748,
+        140,
+        816
+       ]
+      }
+     ]
+    },
+    {
+     "id": "torch",
+     "type": "button",
+     "box": [
+      370,
+      742,
+      672,
+      822
+     ],
+     "role": "button",
+     "children": [
+      {
+       "id": "torch_icon",
+       "type": "icon",
+       "box": [
+        376,
+        748,
+        466,
+        816
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "merge_panel",
+   "type": "panel",
+   "box": [
+    30,
+    858,
+    690,
+    1124
+   ],
+   "texts": "title",
+   "margins": [
+    30,
+    30,
+    30,
+    30
+   ],
+   "children": [
+    {
+     "id": "slot",
+     "type": "panel",
+     "box": [
+      50,
+      914,
+      142,
+      1006
+     ],
+     "repeat": "find",
+     "margins": [
+      14,
+      14,
+      14,
+      14
+     ],
+     "children": [
+      {
+       "id": "slot_icon",
+       "type": "icon",
+       "box": [
+        56,
+        920,
+        136,
+        1000
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reroll",
+   "type": "button",
+   "box": [
+    46,
+    1154,
+    350,
+    1240
+   ],
+   "role": "reroll",
+   "children": [
+    {
+     "id": "reroll_icon",
+     "type": "icon",
+     "box": [
+      54,
+      1162,
+      124,
+      1232
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leave",
+   "type": "button",
+   "box": [
+    370,
+    1154,
+    674,
+    1240
+   ],
+   "role": "button"
+  }
+ ]
+}

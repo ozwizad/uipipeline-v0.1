@@ -1,0 +1,70 @@
+{
+ "viewport": [
+  720,
+  1280
+ ],
+ "fonts": {
+  "display": {
+   "pool": [
+    "fantasy"
+   ],
+   "font": "PirataOne-Regular.ttf"
+  },
+  "body": {
+   "pool": [
+    "sans",
+    "serif"
+   ],
+   "font": "Eczar-w600.ttf"
+  }
+ },
+ "roles": {
+  "title": {
+   "font": "display",
+   "align": "center"
+  },
+  "name": {
+   "font": "display"
+  },
+  "category": {
+   "font": "body"
+  },
+  "desc": {
+   "font": "body",
+   "wrap": true
+  },
+  "button": {
+   "font": "display"
+  },
+  "reroll": {
+   "font": "display"
+  },
+  "stat": {
+   "font": "body"
+  },
+  "option_name": {
+   "font": "display"
+  },
+  "option_desc": {
+   "font": "body"
+  },
+  "node_label": {
+   "font": "display",
+   "align": "center"
+  },
+  "seal": {
+   "font": "display"
+  }
+ },
+ "button_states": {
+  "hover": [
+   1.25,
+   1.15,
+   1.0
+  ],
+  "pressed": 0.72,
+  "disabled": 0.5
+ },
+ "outline_scale": 3,
+ "require_chars": "\u00e7\u011f\u0131\u00f6\u015f\u00fc\u00c7\u011e\u0130\u00d6\u015e\u00dc"
+}

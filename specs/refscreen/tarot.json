@@ -1,0 +1,42 @@
+{
+ "name": "tarot",
+ "ref": "tarot_ref.png",
+ "size": [
+  720,
+  1280
+ ],
+ "res_dir": "res://assets/ui/tarot_ref",
+ "font_dir": "res://assets/fonts/tarot_ref",
+ "slots": [],
+ "taps": [
+  {
+   "id": "sealfate",
+   "rects": [
+    [
+     198,
+     1104,
+     522,
+     1187
+    ]
+   ],
+   "_label": "SEAL FATE"
+  }
+ ],
+ "_static_text": [
+  "DRAW YOUR FATE",
+  "THE WOLF",
+  "THE BLOOD MOON",
+  "THE ANVIL",
+  "B",
+  "LIFE STEAL",
+  "REINFORCEMENT",
+  "RECEIVED",
+  "SEAL FATE"
+ ],
+ "_todo": [
+  "check tarot_draft.png; delete slots that never change",
+  "add bars / sprites / taps / select_frames by hand (see hamlet.json, barracks.json)",
+  "same live value in several places -> merge into one slot id"
+ ],
+ "_note": "card text is card art; cards become sprites/taps when tarot gameplay is wired"
+}

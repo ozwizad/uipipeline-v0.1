@@ -1,0 +1,189 @@
+{
+ "name": "blacksmith",
+ "ref": "blacksmith_ref.png",
+ "size": [
+  720,
+  1280
+ ],
+ "res_dir": "res://assets/ui/blacksmith_ref",
+ "font_dir": "res://assets/fonts/blacksmith_ref",
+ "slots": [
+  {
+   "id": "num",
+   "find": "^[\\d,.]+$",
+   "align": "left",
+   "_ref_text": "240",
+   "_count": 5,
+   "_boxes": [
+    [
+     483,
+     26,
+     555,
+     66
+    ],
+    [
+     625,
+     27,
+     692,
+     67
+    ],
+    [
+     355,
+     807,
+     409,
+     846
+    ],
+    [
+     585,
+     807,
+     635,
+     847
+    ],
+    [
+     132,
+     808,
+     175,
+     846
+    ]
+   ]
+  },
+  {
+   "id": "emberx",
+   "find": "^EMBER\\s?[\\d,.]+X$",
+   "align": "left",
+   "_ref_text": "EMBER 2X",
+   "near": [
+    504,
+    563,
+    672,
+    620
+   ],
+   "_boxes": [
+    [
+     518,
+     577,
+     658,
+     606
+    ]
+   ]
+  },
+  {
+   "id": "num2",
+   "find": "^\\+[\\d,.]+$",
+   "align": "left",
+   "_ref_text": "+10",
+   "_count": 2,
+   "_boxes": [
+    [
+     106,
+     604,
+     159,
+     637
+    ],
+    [
+     335,
+     604,
+     385,
+     637
+    ]
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "quote",
+   "area": [
+    309,
+    166,
+    649,
+    268
+   ],
+   "align": "left",
+   "_ref_text": "Bring me embers, and I / will temper your fate."
+  }
+ ],
+ "_bars_suggested": [
+  {
+   "id": "bar0",
+   "near": [
+    [
+     51,
+     761,
+     216,
+     791
+    ],
+    [
+     279,
+     761,
+     444,
+     791
+    ],
+    [
+     506,
+     761,
+     670,
+     791
+    ]
+   ]
+  }
+ ],
+ "taps": [
+  {
+   "id": "temperweap",
+   "rects": [
+    [
+     173,
+     906,
+     550,
+     1007
+    ]
+   ],
+   "_label": "TEMPER WEAPON"
+  },
+  {
+   "id": "upgrade",
+   "rects": [
+    [
+     112,
+     1160,
+     349,
+     1244
+    ]
+   ],
+   "_label": "UPGRADE"
+  },
+  {
+   "id": "leave",
+   "rects": [
+    [
+     403,
+     1160,
+     678,
+     1244
+    ]
+   ],
+   "_label": "LEAVE"
+  }
+ ],
+ "_static_text": [
+  "BLACKSMITH",
+  "MAX HP",
+  "START GOLD",
+  "TEMPER WEAPON",
+  "UPGRADE",
+  "LEAVE"
+ ],
+ "_todo": [
+  "check blacksmith_draft.png; delete slots that never change",
+  "add bars / sprites / taps / select_frames by hand (see hamlet.json, barracks.json)",
+  "same live value in several places -> merge into one slot id"
+ ],
+ "erase": [
+  {
+   "gemini_star": [
+    608,
+    1173
+   ]
+  }
+ ]
+}

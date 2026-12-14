@@ -1,0 +1,86 @@
+{
+ "screen": "BlessingOverlay",
+ "ref": "assets/ui/screens/blessing_ref.png",
+ "bg": "assets/ui/screens/blessing_bg_clean.png",
+ "text_fix": {
+  "CHOOSEYOURBLESSING": "CHOOSE YOUR BLESSING"
+ },
+ "elements": [
+  {
+   "id": "title",
+   "type": "plate",
+   "box": [
+    80,
+    205,
+    640,
+    300
+   ],
+   "texts": "title",
+   "margins": [
+    56,
+    22,
+    56,
+    22
+   ],
+   "src_dx": 150
+  },
+  {
+   "id": "card",
+   "type": "panel",
+   "box": [
+    50,
+    400,
+    670,
+    610
+   ],
+   "repeat": "find",
+   "texts": [
+    "name",
+    "category",
+    "desc"
+   ],
+   "margins": [
+    52,
+    52,
+    52,
+    52
+   ],
+   "children": [
+    {
+     "id": "icon",
+     "type": "icon",
+     "box": [
+      80,
+      432,
+      226,
+      578
+     ]
+    },
+    {
+     "id": "choose",
+     "type": "button",
+     "box": [
+      500,
+      476,
+      640,
+      534
+     ],
+     "role": "button",
+     "text": "CHOOSE >"
+    }
+   ]
+  },
+  {
+   "id": "reroll",
+   "type": "button",
+   "box": [
+    250,
+    1192,
+    470,
+    1248
+   ],
+   "role": "reroll",
+   "text": "REROLL (50 GOLD)"
+  }
+ ]
+}
